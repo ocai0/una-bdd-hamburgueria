@@ -19,16 +19,20 @@ Funcionalidade: Pedidos na hamburgueria Peppa Lanches
 
   @inexistente
   Cenário: Pedido de item inexistente
-  ...
+    Quando o usuário fizer o pedido de algum item que não exista no cardápio
+    Então o sistema deve informar que o item não existe
 
   @quantidade
   Cenário: Pedido com quantidade inválida
-  ...
+    Quando o usuário fizer o pedido com a quantidade inválida
+    Então o sistema deve informar que o item não pôde ser adicionado
 
   @desconto
   Cenário: Pedido com desconto de 10 por cento
-  ...
+    Quando o usuário fizer o pedido de dois X-burgers e aplicar o cupom de desconto DESC10
+    Então o sistema deve calcular o valor com 10% de desconto
   
   @sla
   Cenário: Calcular tempo estimado de preparo
-  ...
+    Quando o usuário fizer o pedido de um X-burger e uma batata frita
+    Então o sistema deve informar o tempo médio para o preparo do seu pedido
